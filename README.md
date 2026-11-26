@@ -5,7 +5,7 @@ Veriler gömülü H2 veritabanına (`data/kitaplik.mv.db` dosyasına) kaydediliy
 
 ## Gerekenler
 
-- JDK 17 veya üstü (ben OpenJDK 21 ile denedim)
+- JDK 17 veya üstü (ben OpenJDK 27 ile denedim)
 - Maven kurmak şart değil, projede Maven Wrapper (`mvnw`) var
 
 ## Çalıştırma
